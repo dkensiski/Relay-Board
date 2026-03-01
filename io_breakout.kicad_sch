@@ -1,0 +1,7640 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "a9ea5217-fae9-48bb-874c-af1545aa4fb9")
+	(paper "USLetter")
+	(title_block
+		(title "Controller IO Breakout")
+		(date "2025-07-20")
+		(rev "0.7")
+		(company "Author: David Kensiski")
+	)
+	(lib_symbols
+		(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x02_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Socket"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x02_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x08_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x08_Pin"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x08, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x08_Pin_1_1"
+				(rectangle
+					(start 0.8636 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -10.033)
+					(end 0 -10.287)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 7.62) (xy 0.8636 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 5.08) (xy 0.8636 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 2.54) (xy 0.8636 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 0.8636 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -7.62) (xy 0.8636 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -10.16) (xy 0.8636 -10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 7.62 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -5.08 180)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 180)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -10.16 180)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_01x08_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x08_Socket"
+				(at 0 -12.7 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x08, script generated"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x08_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 7.62) (xy -0.508 7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy -0.508 5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -7.62) (xy -0.508 -7.62)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -10.16) (xy -0.508 -10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 7.112)
+					(mid -0.5058 7.62)
+					(end 0 8.128)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 4.572)
+					(mid -0.5058 5.08)
+					(end 0 5.588)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -8.128)
+					(mid -0.5058 -7.62)
+					(end 0 -7.112)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -10.668)
+					(mid -0.5058 -10.16)
+					(end 0 -9.652)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "Pin_8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:Conn_Coaxial"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0.254 3.048 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_Coaxial"
+				(at 2.921 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "BNC SMA SMB SMC LEMO coaxial connector CINCH RCA MCX MMCX U.FL UMRF"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "*BNC* *SMA* *SMB* *SMC* *Cinch* *LEMO* *UMRF* *MCX* *U.FL*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_Coaxial_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 1.778 0)
+					(mid 0.222 -1.8079)
+					(end -1.778 -0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.778 0.508)
+					(mid 0.2221 1.8084)
+					(end 1.778 0)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54) (xy 0 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_Coaxial_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "In"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "Ext"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Small_US"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small_US"
+				(at 0.254 -2.032 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "capacitor, small US symbol"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_Small_US_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start -1.524 -0.762)
+					(mid 0 -0.3734)
+					(end 1.524 -0.762)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_US_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:D_Zener"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Zener"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Zener diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "D_Zener_0_1"
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Zener_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:1N4004"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "1N4004"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+				(at 0 -4.445 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.vishay.com/docs/88503/1n4001.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "400V 1A General Purpose Rectifier Diode, DO-41"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "D*DO?41*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "1N4004_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "1N4004_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Relay:DIPxx-1Cxx-51x"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "K"
+				(at 11.43 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "DIPxx-1Cxx-51x"
+				(at 11.43 1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Relay_THT:Relay_StandexMeder_DIP_LowProfile"
+				(at 11.43 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://standexelectronics.com/wp-content/uploads/datasheet_reed_relay_DIP.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Standex Meder DIP reed relay, SPDT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Single Pole Reed Relay SPDT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Relay*StandexMeder*DIP*LowProfile*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "DIPxx-1Cxx-51x_0_0"
+				(polyline
+					(pts
+						(xy 2.54 5.08) (xy 2.54 2.54) (xy 3.175 3.175) (xy 2.54 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DIPxx-1Cxx-51x_0_1"
+				(rectangle
+					(start -10.16 5.08)
+					(end 10.16 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -8.255 1.905)
+					(end -1.905 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -1.905) (xy -2.54 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy -5.08 1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -5.08) (xy -5.08 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 0) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 3.175 3.81)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "DIPxx-1Cxx-51x_1_1"
+				(pin passive line
+					(at -5.08 7.62 270)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 90)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 7.62 270)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 90)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 90)
+					(length 2.54)
+					(hide yes)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 7.62 270)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Relay:SANYOU_SRD_Form_C"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "K3"
+				(at 11.43 1.2701 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Value" "12V Power Relay"
+				(at -12.446 -11.43 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Relay_THT:Relay_SPDT_SANYOU_SRD_Series_Form_C"
+				(at 11.43 -1.27 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "http://www.sanyourelay.ca/public/products/pdf/SRD.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Sanyo SRD relay, Single Pole Miniature Power Relay,"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Single Pole Relay SPDT"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Relay*SPDT*SANYOU*SRD*Series*Form*C*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SANYOU_SRD_Form_C_0_0"
+				(polyline
+					(pts
+						(xy 7.62 5.08) (xy 7.62 2.54) (xy 6.985 3.175) (xy 7.62 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SANYOU_SRD_Form_C_0_1"
+				(rectangle
+					(start -10.16 5.08)
+					(end 10.16 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -8.255 1.905)
+					(end -1.905 -1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -7.62 -1.905) (xy -2.54 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy -5.08 1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -5.08) (xy -5.08 -1.905)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.905 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 0) (xy 0 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.905 0) (xy 2.54 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 3.175 3.81)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 -2.54) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SANYOU_SRD_Form_C_1_1"
+				(polyline
+					(pts
+						(xy 2.54 3.81) (xy 3.175 3.175) (xy 2.54 2.54) (xy 2.54 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 270)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 90)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 7.62 270)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -7.62 90)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 7.62 270)
+					(length 2.54)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Switch:SW_SPDT"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "SW"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SW_SPDT"
+				(at 0 -5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 -7.62 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Switch, single pole double throw"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "switch single-pole double-throw spdt ON-ON"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "SW_SPDT_0_1"
+				(circle
+					(center -2.032 0)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.651 0.254) (xy 1.651 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 -2.54)
+					(radius 0.4572)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "SW_SPDT_1_1"
+				(rectangle
+					(start -3.175 3.81)
+					(end 3.175 -3.81)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:VEE"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VEE"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VEE\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VEE_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 1.27) (xy -0.762 1.27) (xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "VEE_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(rectangle
+		(start 34.544 64.516)
+		(end 45.212 87.884)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 194 194 194 0.5)
+		)
+		(uuid 4d183996-d3e6-4c93-8aa0-a5f0fa47c2fd)
+	)
+	(rectangle
+		(start 108.966 149.86)
+		(end 153.924 168.91)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 712f2279-0205-4531-97de-b0e2d4792468)
+	)
+	(rectangle
+		(start 75.438 58.928)
+		(end 264.16 141.224)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid bd27fd8c-d00e-49ec-bddc-d999c75c6b0a)
+	)
+	(text "NC   NO"
+		(exclude_from_sim no)
+		(at 186.182 110.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "01d5b984-bf54-40fc-8b16-a8668bc524ce")
+	)
+	(text "NTE R56S-5D.5-12\nDIP Relay"
+		(exclude_from_sim no)
+		(at 78.74 187.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "0d5bbe1a-10e8-4e9b-bba1-08bd0bce3471")
+	)
+	(text "1"
+		(exclude_from_sim no)
+		(at 37.592 72.644 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "1b488ed8-98e3-4bc5-8b02-61a1fab57b34")
+	)
+	(text "2.523v at 14v VDD"
+		(exclude_from_sim no)
+		(at 231.648 109.474 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "355a0f75-7060-4774-8783-e7c0626c195e")
+	)
+	(text "Red"
+		(exclude_from_sim no)
+		(at 235.204 57.912 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "37cf59d4-c420-4491-bee8-8d10628bd60d")
+	)
+	(text "blue"
+		(exclude_from_sim no)
+		(at 49.276 81.788 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "410a4431-46e7-411c-a15f-58fc5e9aa36d")
+	)
+	(text "yellow\n"
+		(exclude_from_sim no)
+		(at 50.292 74.168 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "426c8aa9-b218-4a88-8da4-8cb638ce33cb")
+	)
+	(text "Fan Fanout"
+		(exclude_from_sim no)
+		(at 121.158 153.162 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "47550aeb-cc78-4445-9d9b-179f3a6d26a5")
+	)
+	(text "AD1"
+		(exclude_from_sim no)
+		(at 81.28 71.628 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4c2fa777-caa7-45c5-9cc8-cf5c523ee320")
+	)
+	(text " VDD  SENSE\n22.0  3.972\n20.0  3.609\n18.0  3.246\n16.0  2.885\n14.0  2.523\n13.8  2.486\n12.0  2.161\n10.0  1.801\n 8.0  1.441"
+		(exclude_from_sim no)
+		(at 240.792 127.254 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "50dfc955-2c34-468c-a949-0e9371f4742a")
+	)
+	(text "9"
+		(exclude_from_sim no)
+		(at 37.592 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "52b4cf9c-bbad-4a3e-873e-095f5b308dae")
+	)
+	(text "22"
+		(exclude_from_sim no)
+		(at 37.592 70.104 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "55bef409-648b-4cf0-bac1-6432897ebe4d")
+	)
+	(text "2"
+		(exclude_from_sim no)
+		(at 37.592 75.184 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6380bb0b-9b26-422c-9a33-5f02bfb38013")
+	)
+	(text "violet"
+		(exclude_from_sim no)
+		(at 49.784 84.328 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "63e9c330-5b5f-449e-abda-03a721216df6")
+	)
+	(text "green"
+		(exclude_from_sim no)
+		(at 49.784 79.248 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6be503e3-8553-48a8-98f7-14f7f5a5d1d5")
+	)
+	(text "Arcom DB25"
+		(exclude_from_sim no)
+		(at 39.624 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "76bef950-82fd-49c7-b80f-8ec6f96d32bd")
+	)
+	(text "white"
+		(exclude_from_sim no)
+		(at 49.784 71.628 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "77450f12-07e4-4325-ba3a-bfa352832069")
+	)
+	(text "UF1"
+		(exclude_from_sim no)
+		(at 81.534 81.788 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "7e83c52a-f90a-439b-9751-f6f4f0ded2a8")
+	)
+	(text "FAN"
+		(exclude_from_sim no)
+		(at 81.28 69.088 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "912c3478-029b-407c-ade6-afd848afa0f8")
+	)
+	(text "orange"
+		(exclude_from_sim no)
+		(at 50.546 76.708 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "913815fb-1910-4063-9f3e-5e1517313ff5")
+	)
+	(text "red"
+		(exclude_from_sim no)
+		(at 48.768 69.088 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9bb234fc-3bda-4727-b2f1-62614b1a5fe9")
+	)
+	(text "black"
+		(exclude_from_sim no)
+		(at 49.784 66.548 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9efdfdab-08fb-4a01-9111-0752da96e5d7")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 81.534 66.548 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a98d5026-3daf-475f-bf3f-b105bfe915f7")
+	)
+	(text "B"
+		(exclude_from_sim no)
+		(at 146.558 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "acfd3104-744a-48b0-8f4e-b195b03d7cf7")
+	)
+	(text "Auto"
+		(exclude_from_sim no)
+		(at 139.7 118.872 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b597f738-54dd-477e-9e47-96a671072c52")
+	)
+	(text "R"
+		(exclude_from_sim no)
+		(at 143.764 138.43 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b9a7a09b-2a08-403a-aea0-561b3fd8d5e1")
+	)
+	(text "Resistors R13 and R14 must be\ninstalled on the Arcom controller\nboard to use AD1 and AD2 for\ntemperature sensors."
+		(exclude_from_sim no)
+		(at 206.756 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c06120aa-5eed-43c6-8e9b-d98aee1be932")
+	)
+	(text "AD2"
+		(exclude_from_sim no)
+		(at 81.28 74.168 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c97a8a71-99b8-4b49-b40b-bbc74658a3bc")
+	)
+	(text "On"
+		(exclude_from_sim no)
+		(at 149.098 118.872 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cbe0e10e-8614-4753-91d8-0dbb6c59def0")
+	)
+	(text "8"
+		(exclude_from_sim no)
+		(at 37.592 85.344 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cc5de67d-704d-4181-8fd7-fe76dc3f43a6")
+	)
+	(text "B"
+		(exclude_from_sim no)
+		(at 116.84 171.958 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "ccfd3102-035a-4b62-a2a8-41d787c59df4")
+	)
+	(text "Measured Voltage"
+		(exclude_from_sim no)
+		(at 240.538 115.062 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+		)
+		(uuid "cfd4cebf-e08b-496a-94a5-9148ea082a8c")
+	)
+	(text "Black"
+		(exclude_from_sim no)
+		(at 246.888 57.912 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "de8747c2-0c97-4262-8a8c-38545f31407a")
+	)
+	(text "25"
+		(exclude_from_sim no)
+		(at 37.592 67.564 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e14ff048-7d5c-4458-8370-9b684e98442f")
+	)
+	(text "NC   NO"
+		(exclude_from_sim no)
+		(at 140.462 104.394 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "e4de3ed6-5fbb-44fb-aebc-58f298489215")
+	)
+	(text "AD8\n"
+		(exclude_from_sim no)
+		(at 81.534 84.328 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "eb67814c-28b4-4a00-acfb-7ce883346945")
+	)
+	(text "R"
+		(exclude_from_sim no)
+		(at 114.3 171.958 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f955cea1-41e5-43aa-9993-f13052032c92")
+	)
+	(text "Relay & I/O Board"
+		(exclude_from_sim no)
+		(at 134.112 62.738 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "fb158587-41ed-4786-80c9-f211b95cf6a3")
+	)
+	(junction
+		(at 177.8 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "18c2fd34-db05-4c8b-8981-105869be2850")
+	)
+	(junction
+		(at 132.08 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1c472fd9-1c68-4166-9380-cbbd3c38f2c8")
+	)
+	(junction
+		(at 88.9 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1debbc51-0772-49c2-aa40-f5586ae0f1a2")
+	)
+	(junction
+		(at 177.8 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2d17f142-c233-4524-af58-a731d98de9dc")
+	)
+	(junction
+		(at 250.19 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3dea72d7-76b4-4f75-b6ab-fb313b10c005")
+	)
+	(junction
+		(at 255.27 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3eceeb90-49ab-441c-83b7-0d6cf57d4ae3")
+	)
+	(junction
+		(at 133.35 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "402c4e7a-4513-447c-8050-1faa49aad773")
+	)
+	(junction
+		(at 234.95 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "67fa949a-76f2-4c52-a4a7-3166ae2c8d46")
+	)
+	(junction
+		(at 168.91 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8056ade2-facf-4aca-bea6-393e7109aa75")
+	)
+	(junction
+		(at 229.87 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84845875-b697-44ed-a3e6-df38b423125c")
+	)
+	(junction
+		(at 121.92 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86fd2516-5461-4f13-b3b2-2db16fe3fc68")
+	)
+	(junction
+		(at 124.46 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "98129abd-2688-4b0a-9502-789f8a1dcd2c")
+	)
+	(junction
+		(at 144.78 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99210172-1c3f-4905-8212-b1cee683b202")
+	)
+	(junction
+		(at 247.65 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b45aa29-f5e4-4c54-8c35-ac0e2fd64210")
+	)
+	(junction
+		(at 151.13 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e6214c8-4888-4109-835d-76ac646ade26")
+	)
+	(junction
+		(at 130.81 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0676763-1cb8-4240-9585-85f45e0969ce")
+	)
+	(junction
+		(at 144.78 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0faf558-d7f5-428e-a19c-01a944277b8e")
+	)
+	(junction
+		(at 227.33 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a6ecf2aa-4399-46a5-aa5c-836fad349e25")
+	)
+	(junction
+		(at 232.41 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab31a49b-1d10-4508-837e-1d1a2389b996")
+	)
+	(junction
+		(at 187.96 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac088dcd-7749-41f0-a001-ec117ae6c3ab")
+	)
+	(junction
+		(at 132.08 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1e34250-cad5-4a2a-bb92-5856c11ed643")
+	)
+	(junction
+		(at 219.71 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c48f4d93-e834-4f31-9592-ed8b6351fd69")
+	)
+	(junction
+		(at 123.19 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e98c1522-9778-429c-ba6d-6618f039fe30")
+	)
+	(junction
+		(at 252.73 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9e005d9-1dc9-49cb-bbdc-15ec414a4da2")
+	)
+	(no_connect
+		(at 41.91 82.55)
+		(uuid "09f5f954-d708-404c-8bf5-353850c3b94a")
+	)
+	(no_connect
+		(at 139.7 100.33)
+		(uuid "3e9e0888-0843-4d96-ad66-bbc509274a63")
+	)
+	(no_connect
+		(at 190.5 115.57)
+		(uuid "9454a33d-5b3f-4dbd-9651-34a59989f9e8")
+	)
+	(no_connect
+		(at 41.91 80.01)
+		(uuid "e2bacc6e-ecd5-45b2-a085-b2b8a28ff4ef")
+	)
+	(no_connect
+		(at 41.91 77.47)
+		(uuid "f70cd987-0dd5-4908-8ed9-2b295f93c402")
+	)
+	(wire
+		(pts
+			(xy 233.68 35.56) (xy 234.95 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01960b7b-8dd4-43e1-abfa-2d186b61c289")
+	)
+	(wire
+		(pts
+			(xy 88.9 97.79) (xy 88.9 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0255fad5-c482-44b5-a53d-2f53dad76eea")
+	)
+	(wire
+		(pts
+			(xy 177.8 92.71) (xy 187.96 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "027db49e-f7cd-4b58-b11a-b464bdbe42bf")
+	)
+	(wire
+		(pts
+			(xy 130.81 157.48) (xy 130.81 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02d4365d-ba3a-4d20-a4cd-5e918a4971a5")
+	)
+	(wire
+		(pts
+			(xy 78.74 72.39) (xy 229.87 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03f25067-df41-4c4d-a3dc-5fc39decf1b9")
+	)
+	(wire
+		(pts
+			(xy 229.87 72.39) (xy 229.87 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "03fc340f-5c73-4d9b-af43-d93cf7645bc8")
+	)
+	(wire
+		(pts
+			(xy 39.37 74.93) (xy 67.31 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04562cdf-1994-4466-b25d-f5b48d2cebcc")
+	)
+	(wire
+		(pts
+			(xy 255.27 35.56) (xy 255.27 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0528b130-e91a-4510-aa30-a78337d0f3eb")
+	)
+	(wire
+		(pts
+			(xy 132.08 99.06) (xy 132.08 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06077dc6-7e78-4c5e-9648-86ed331f32b6")
+	)
+	(wire
+		(pts
+			(xy 74.93 97.79) (xy 88.9 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "069508d1-9e99-42ef-ab9e-918998e16dc1")
+	)
+	(wire
+		(pts
+			(xy 219.71 107.95) (xy 222.25 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06dcf464-d980-479f-90f5-29e104547049")
+	)
+	(wire
+		(pts
+			(xy 41.91 82.55) (xy 67.31 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07647304-987a-4331-9655-e823cd8b5cbe")
+	)
+	(wire
+		(pts
+			(xy 144.78 149.86) (xy 144.78 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07d8f416-6a3a-4be6-8712-ce6c86000618")
+	)
+	(wire
+		(pts
+			(xy 152.4 133.35) (xy 152.4 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0813c549-4cb9-4d92-b425-81f25e47e67f")
+	)
+	(wire
+		(pts
+			(xy 151.13 92.71) (xy 177.8 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09556516-de49-441a-b819-0eb2c35db457")
+	)
+	(wire
+		(pts
+			(xy 132.08 115.57) (xy 132.08 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0aa4ba95-fb16-481b-8fc9-4ebab75709bf")
+	)
+	(wire
+		(pts
+			(xy 175.26 130.81) (xy 175.26 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1138b659-cc66-4b47-8973-5bdf251a1810")
+	)
+	(wire
+		(pts
+			(xy 168.91 99.06) (xy 168.91 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1582a2d4-0604-4dea-b56e-c42f46f1eb9c")
+	)
+	(wire
+		(pts
+			(xy 187.96 92.71) (xy 187.96 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1723a27b-d547-4a52-808e-3fa3084dbb66")
+	)
+	(wire
+		(pts
+			(xy 254 35.56) (xy 255.27 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ba7f84e-4c64-4a73-9b5d-65ccc0fc9c38")
+	)
+	(wire
+		(pts
+			(xy 39.37 72.39) (xy 67.31 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d3c1fab-86cd-4f98-8495-f16f1f55952a")
+	)
+	(wire
+		(pts
+			(xy 187.96 92.71) (xy 219.71 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ff1fef9-404e-4120-bb2c-c8f2f4e84c99")
+	)
+	(wire
+		(pts
+			(xy 78.74 82.55) (xy 158.75 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2311e03a-0d0e-45fe-97da-18f779cb25a1")
+	)
+	(wire
+		(pts
+			(xy 227.33 41.91) (xy 229.87 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23389f4e-2494-4c8c-94d9-afb4b5fe4f2d")
+	)
+	(wire
+		(pts
+			(xy 232.41 62.23) (xy 232.41 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24aa307e-7c88-4e89-914c-8520ac92546d")
+	)
+	(wire
+		(pts
+			(xy 219.71 115.57) (xy 219.71 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2929c830-8bfe-440c-82ae-3d652fa69159")
+	)
+	(wire
+		(pts
+			(xy 247.65 35.56) (xy 247.65 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ec45b3d-998b-46d7-90d5-65ddd329b65c")
+	)
+	(wire
+		(pts
+			(xy 234.95 35.56) (xy 234.95 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f43b90c-88c6-41ec-b0bf-78e543654c49")
+	)
+	(wire
+		(pts
+			(xy 123.19 116.84) (xy 123.19 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "340376fc-9296-4807-8079-2d636f944317")
+	)
+	(wire
+		(pts
+			(xy 78.74 69.85) (xy 113.03 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "392c97a1-079b-46de-8a24-9588767cdfcf")
+	)
+	(wire
+		(pts
+			(xy 232.41 85.09) (xy 232.41 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39a0293f-efdf-4302-8de4-71d6c3b27c8a")
+	)
+	(wire
+		(pts
+			(xy 114.3 157.48) (xy 114.3 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d306e78-4302-4c44-b4f2-12d8ad44ecf2")
+	)
+	(wire
+		(pts
+			(xy 114.3 157.48) (xy 121.92 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e632b2d-611d-43e7-a9ce-de0692622e74")
+	)
+	(wire
+		(pts
+			(xy 229.87 62.23) (xy 229.87 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f4023d1-5750-4781-b5f6-1783198f956c")
+	)
+	(wire
+		(pts
+			(xy 121.92 157.48) (xy 121.92 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41a9f0b0-01c4-4a7a-822d-cb4d77743858")
+	)
+	(wire
+		(pts
+			(xy 180.34 140.97) (xy 180.34 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "461fde3b-ae27-4dfa-93dc-bebfba21be28")
+	)
+	(wire
+		(pts
+			(xy 219.71 100.33) (xy 219.71 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47a5f763-fdd5-416e-84e9-5cc7e6c8034b")
+	)
+	(wire
+		(pts
+			(xy 151.13 116.84) (xy 147.32 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a45e3f4-9795-40fe-9adb-b742f7df7f6d")
+	)
+	(wire
+		(pts
+			(xy 234.95 31.75) (xy 234.95 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "534ec620-54c1-4c28-885b-608d79ecb1e1")
+	)
+	(wire
+		(pts
+			(xy 247.65 31.75) (xy 247.65 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57828267-01bd-4ae9-a22f-5e5f622843a1")
+	)
+	(wire
+		(pts
+			(xy 97.79 67.31) (xy 97.79 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d83b95a-a0f7-4570-ba52-f274cd71883a")
+	)
+	(wire
+		(pts
+			(xy 227.33 35.56) (xy 227.33 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f596796-cea2-4a8d-b56d-18d90b97c801")
+	)
+	(wire
+		(pts
+			(xy 88.9 92.71) (xy 132.08 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63cf59b1-b759-44a4-a049-1b178be226ef")
+	)
+	(wire
+		(pts
+			(xy 229.87 82.55) (xy 229.87 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "640697f1-94dc-4446-9e4f-7747821a00cd")
+	)
+	(wire
+		(pts
+			(xy 158.75 116.84) (xy 168.91 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64ae807d-6f3c-45a3-9556-05f0f581f84a")
+	)
+	(wire
+		(pts
+			(xy 124.46 160.02) (xy 124.46 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66e11cef-5cbb-42d1-a25d-88d81877bac9")
+	)
+	(wire
+		(pts
+			(xy 113.03 69.85) (xy 113.03 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67796e86-090f-4db8-9f4c-25acf21609e4")
+	)
+	(wire
+		(pts
+			(xy 88.9 91.44) (xy 88.9 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "684e4077-b460-4281-8031-59a5962fec5f")
+	)
+	(wire
+		(pts
+			(xy 41.91 77.47) (xy 67.31 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a02235a-3093-421e-a549-0d697e47a503")
+	)
+	(wire
+		(pts
+			(xy 142.24 115.57) (xy 142.24 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76dd295e-0cf6-4f9f-95f6-c55938d798be")
+	)
+	(wire
+		(pts
+			(xy 78.74 67.31) (xy 97.79 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "797cb596-8eae-4240-8ccf-5fb0560ff663")
+	)
+	(wire
+		(pts
+			(xy 152.4 130.81) (xy 147.32 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ae58ce7-bac7-44f1-a64f-dcda3017ad17")
+	)
+	(wire
+		(pts
+			(xy 123.19 99.06) (xy 123.19 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d54c38b-69d2-4cc1-a0a6-09d93dda6c0a")
+	)
+	(wire
+		(pts
+			(xy 133.35 160.02) (xy 147.32 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "802432b6-47b1-433e-af7d-76bcae8fc237")
+	)
+	(wire
+		(pts
+			(xy 232.41 41.91) (xy 232.41 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "816cab4d-c615-42ff-849a-f9966b8fec27")
+	)
+	(wire
+		(pts
+			(xy 39.37 69.85) (xy 67.31 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81df322d-81b9-4a3f-a04d-b9740ae6b656")
+	)
+	(wire
+		(pts
+			(xy 78.74 74.93) (xy 250.19 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8524a4de-fa01-405d-97e5-d0a4f3b3ceaf")
+	)
+	(wire
+		(pts
+			(xy 247.65 41.91) (xy 250.19 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88b6a248-86f2-4750-b88d-67dd50e6558b")
+	)
+	(wire
+		(pts
+			(xy 123.19 99.06) (xy 132.08 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88d0b28a-536c-47d5-a049-514d430fc8c5")
+	)
+	(wire
+		(pts
+			(xy 113.03 116.84) (xy 123.19 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "890911d9-9a19-47bb-8cb1-8b7d8d3ed583")
+	)
+	(wire
+		(pts
+			(xy 250.19 74.93) (xy 250.19 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a4a561a-2e3e-4db0-a4d6-9ccd587aace5")
+	)
+	(wire
+		(pts
+			(xy 124.46 160.02) (xy 133.35 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8c318a63-89d7-496e-90e2-12f37c0e2454")
+	)
+	(wire
+		(pts
+			(xy 185.42 115.57) (xy 185.42 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e3ec582-ba6b-4d09-8450-5bbd82b888d8")
+	)
+	(wire
+		(pts
+			(xy 158.75 82.55) (xy 158.75 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fa00f54-ee64-413a-b833-3ccbaca4ddda")
+	)
+	(wire
+		(pts
+			(xy 177.8 116.84) (xy 168.91 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93b61210-9065-4482-bc0b-52edaa1d4d82")
+	)
+	(wire
+		(pts
+			(xy 229.87 85.09) (xy 232.41 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93ea5118-ddd8-4a9c-9197-ddde31bccdc3")
+	)
+	(wire
+		(pts
+			(xy 177.8 115.57) (xy 177.8 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95635f06-bf5e-440f-af80-1d24a41578d0")
+	)
+	(wire
+		(pts
+			(xy 177.8 92.71) (xy 177.8 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95beb996-8c87-4ed3-a27b-57a1ceb8d009")
+	)
+	(wire
+		(pts
+			(xy 144.78 129.54) (xy 144.78 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "984226d3-8e47-40fb-8111-fcdfd31bbb43")
+	)
+	(wire
+		(pts
+			(xy 116.84 160.02) (xy 116.84 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99d62b5f-e07a-407a-9c34-0f86f38d4854")
+	)
+	(wire
+		(pts
+			(xy 41.91 80.01) (xy 67.31 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a08e6021-c200-4a1a-a77f-d1a87c851694")
+	)
+	(wire
+		(pts
+			(xy 80.01 92.71) (xy 88.9 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a103532b-f7cf-44b1-85b3-0d94c80fd2e9")
+	)
+	(wire
+		(pts
+			(xy 39.37 67.31) (xy 67.31 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5bed06d-3f47-41bb-82d4-51758ed21d26")
+	)
+	(wire
+		(pts
+			(xy 121.92 157.48) (xy 130.81 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7ead52d-5694-46ca-a492-866a9b3588b5")
+	)
+	(wire
+		(pts
+			(xy 177.8 99.06) (xy 177.8 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6fe776d-239f-427d-b81c-1af1da4284f1")
+	)
+	(wire
+		(pts
+			(xy 133.35 160.02) (xy 133.35 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b96471ed-b982-4009-8966-001f3c4136b8")
+	)
+	(wire
+		(pts
+			(xy 168.91 99.06) (xy 177.8 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baa28434-7bc6-482b-adcb-ec19f05eb587")
+	)
+	(wire
+		(pts
+			(xy 144.78 92.71) (xy 144.78 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc77ab59-fd02-4a80-83d4-3c20e8228418")
+	)
+	(wire
+		(pts
+			(xy 180.34 130.81) (xy 175.26 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bdabb824-83d1-4265-bb84-303238f36f22")
+	)
+	(wire
+		(pts
+			(xy 39.37 85.09) (xy 67.31 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be3aa6a9-1115-4e3e-a2dc-cf5cbf1a3f19")
+	)
+	(wire
+		(pts
+			(xy 132.08 116.84) (xy 123.19 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2827659-4bd2-415a-b9e9-dc5b23ac4fb4")
+	)
+	(wire
+		(pts
+			(xy 252.73 62.23) (xy 252.73 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3c82f00-c014-4064-86e4-599e466e76bc")
+	)
+	(wire
+		(pts
+			(xy 250.19 82.55) (xy 250.19 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c48f267e-858b-4154-bef1-485f96fab2e7")
+	)
+	(wire
+		(pts
+			(xy 78.74 85.09) (xy 222.25 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca9c90d0-e507-4928-9f68-7bed0ed7841c")
+	)
+	(wire
+		(pts
+			(xy 147.32 116.84) (xy 147.32 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caa2368c-8fb2-4280-b750-01e81a195016")
+	)
+	(wire
+		(pts
+			(xy 250.19 85.09) (xy 252.73 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cca8c58b-42d1-4641-83e0-e33e858fb722")
+	)
+	(wire
+		(pts
+			(xy 250.19 41.91) (xy 250.19 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cde35214-8570-4040-b921-7aea01d91fc8")
+	)
+	(wire
+		(pts
+			(xy 116.84 160.02) (xy 124.46 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1e31294-e43c-477e-a038-062498bf3ba4")
+	)
+	(wire
+		(pts
+			(xy 227.33 31.75) (xy 227.33 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d27fc22e-9240-441d-b372-e277a825d0ef")
+	)
+	(wire
+		(pts
+			(xy 144.78 92.71) (xy 151.13 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2b7c77c-4289-4b4f-bd22-b711b70dda2b")
+	)
+	(wire
+		(pts
+			(xy 255.27 31.75) (xy 255.27 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d41592b4-d263-41ab-900a-ae3a6951c7aa")
+	)
+	(wire
+		(pts
+			(xy 229.87 41.91) (xy 229.87 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4bfa9fd-5199-4818-8842-192fc9ba0254")
+	)
+	(wire
+		(pts
+			(xy 234.95 41.91) (xy 232.41 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d93c1e32-11de-420b-9d89-9ebd95009c07")
+	)
+	(wire
+		(pts
+			(xy 130.81 157.48) (xy 144.78 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dcb8b37b-8c1b-4831-a88a-c333231e844f")
+	)
+	(wire
+		(pts
+			(xy 144.78 128.27) (xy 144.78 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd6ebae4-fb95-4093-aafd-e43114865f34")
+	)
+	(wire
+		(pts
+			(xy 252.73 85.09) (xy 252.73 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deeb8f5a-91c9-423a-b4e2-25cd14bc690d")
+	)
+	(wire
+		(pts
+			(xy 132.08 92.71) (xy 132.08 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2605db1-6ee0-42f4-a4bf-61c9190c89b6")
+	)
+	(wire
+		(pts
+			(xy 132.08 92.71) (xy 144.78 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2fed4ad-9e57-4b39-8c59-4f8bb44db9bc")
+	)
+	(wire
+		(pts
+			(xy 222.25 85.09) (xy 222.25 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e38ef98e-d658-431e-8ce7-47557ddaf71a")
+	)
+	(wire
+		(pts
+			(xy 147.32 130.81) (xy 147.32 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e47dfa33-3b52-4696-a2a5-b65c8369eefe")
+	)
+	(wire
+		(pts
+			(xy 168.91 116.84) (xy 168.91 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5822b91-c50c-45de-881e-7709e82ac044")
+	)
+	(wire
+		(pts
+			(xy 227.33 35.56) (xy 228.6 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e90f16f6-b375-4efb-8fcc-6dece59c01e2")
+	)
+	(wire
+		(pts
+			(xy 247.65 35.56) (xy 248.92 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb2b3d9a-1057-4a32-a9b7-6d6ced72fc25")
+	)
+	(wire
+		(pts
+			(xy 151.13 92.71) (xy 151.13 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb99630c-213c-40da-b116-914e757d526f")
+	)
+	(wire
+		(pts
+			(xy 147.32 149.86) (xy 147.32 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eede08c0-3f01-436a-8bae-6dde304d9642")
+	)
+	(wire
+		(pts
+			(xy 255.27 41.91) (xy 252.73 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef28ffcc-ecd3-41ae-b807-7defe087faa3")
+	)
+	(wire
+		(pts
+			(xy 250.19 62.23) (xy 250.19 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4018857-2692-4817-ae67-e3761eae2fad")
+	)
+	(wire
+		(pts
+			(xy 252.73 41.91) (xy 252.73 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f717efac-9eb2-45c3-8626-956ccd3f2896")
+	)
+	(image
+		(at 78.486 172.72)
+		(scale 0.300865)
+		(uuid "015a4749-8009-49d9-8655-8bfeface69f9")
+		(data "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"
+			"p8Sz0fMjy5m1ktXuhfLy9Sr06vZW9g73Lvd+5KPnk+hT5zPqa++7wrfdD+MX4LfN7zZbi81l17JH"
+			"/R39V/pfCCAFhAaUBzwONA2UBLYugBf4L9i+4MFCw4Wihc1BIIgdtD3oYTA9eHnwr4uwi4IXVSx6"
+			"GmIdkhfSGUoJXRZ6OPRDmGfYlrD74cbh0vCOCIWI2IjaiI+RXpHFkQNRllEro65Fa0QLolticDER"
+			"MQdixhZ7L96xeDjWPrYg9tYS+pLsJVeWaiwVLj29TGEZZ9mJOExcZNzhuK+cIE4NZyyeHV8ZP8pl"
+			"cXdyX/I8eCW8Eb4rv5j/LME1oTjheaJr4vbEkST3pNKkVwKWoFzwJtkvuSr5Y0pQysGUCWGksCEV"
+			"nxqXekqkLEoRXUjTTstO6xWbiQvEA8udl+9YPioJkBxIh9KXpLdkqCBDUpfUWPqDdDDTLbMi81NW"
+			"RNaJbKVsUXZXjmnOxpxnuT65P69Ar+Cu6MjTzVubN7iSubJ6FbQqflXHav3V+auH1/iuObSWuDZl"
+			"7W/rrNYVr3u/PnJ9a75W/pr8oR98f6grkC+QFNze4LKh6kf0j4Ifuzfabty18Xshr/BqkVVRadHX"
+			"TdxNV3+y/qnsp4nNCZu7tzhs2bMVu1W09dY2922HipWKc4uHti/Y3lRCKykseb9j2Y4rpXalVTuJ"
+			"O6U7B8oCy1p2GezauutreVJ5f4VnRUOlZuXGyo+7ebv79njsqa/Sqiqq+rJXsPdOtW91U41RTek+"
+			"7L7MfU/3R+zv/Jnxc+0BjQNFB74dFB0cOBRy6EKtY23tYc3DW+rgOmndyJHYIz1HvY621JvXVzdQ"
+			"G4qOgWPSYy9+ifvl1vGA4x0nGCfqTxqerGykNBY2QU05TaPNSc0DLdEtvaf8T3W0urQ2/mrx68E2"
+			"3baK06qnt5whnsk/M3E29+xYu7j91bnEc0Mdyzrun486f/PCogvdFwMuXr7kc+l8J7Pz7GXXy21X"
+			"nK+cusq42nzN4VpTl31X42/2vzV2O3Q3XXe83tLj1NPaO7/3TJ9737kbXjcu3WTfvNa/sL/3Vvit"
+			"O7djbw/c4d15fld49829zHvj99c8wDwofKj4sPSR5qOa301+bxhwGDg96DXY9Tj08f0h7tDLJ+lP"
+			"vg7nPyU/LX2m86z2uc3zthGfkZ4Xi18MvxS/HH9V8IfSH5WvjV+f/NPjz67RqNHhN5I3E283vVN/"
+			"d/C93fuOseCxRx9SP4x/LPyk/unQZ8bnzi+RX56NZ33FfS37ZvKt9XvA9wcTqRMTYo6EMzUKoBCF"
+			"ExIAeHsQAHI0ABRkhiAunp6tpwSa/h6YIvCfeHr+nhIHAOoRMzkWsdoBOIao0RokN2InR6IwDwDb"
+			"2sp0Zg6emtknBYt8vez1mqS725esAf+Q6Xn+L3X/04LJrHbgn/Zfh+cNdDmojPIAAACWZVhJZk1N"
+			"ACoAAAAIAAUBEgADAAAAAQABAAABGgAFAAAAAQAAAEoBGwAFAAAAAQAAAFIBKAADAAAAAQACAACH"
+			"aQAEAAAAAQAAAFoAAAAAAAAAkAAAAAEAAACQAAAAAQADkoYABwAAABIAAACEoAIABAAAAAEAAAGP"
+			"oAMABAAAAAEAAAHGAAAAAEFTQ0lJAAAAU2NyZWVuc2hvdEfVDE8AAAAJcEhZcwAAFiUAABYlAUlS"
+			"JPAAAALXaVRYdFhNTDpjb20uYWRvYmUueG1wAAAAAAA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2Jl"
+			"Om5zOm1ldGEvIiB4OnhtcHRrPSJYTVAgQ29yZSA2LjAuMCI+CiAgIDxyZGY6UkRGIHhtbG5zOnJk"
+			"Zj0iaHR0cDovL3d3dy53My5vcmcvMTk5OS8wMi8yMi1yZGYtc3ludGF4LW5zIyI+CiAgICAgIDxy"
+			"ZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiCiAgICAgICAgICAgIHhtbG5zOmV4aWY9Imh0dHA6"
+			"Ly9ucy5hZG9iZS5jb20vZXhpZi8xLjAvIgogICAgICAgICAgICB4bWxuczp0aWZmPSJodHRwOi8v"
+			"bnMuYWRvYmUuY29tL3RpZmYvMS4wLyI+CiAgICAgICAgIDxleGlmOlBpeGVsWERpbWVuc2lvbj41"
+			"ODg8L2V4aWY6UGl4ZWxYRGltZW5zaW9uPgogICAgICAgICA8ZXhpZjpVc2VyQ29tbWVudD5TY3Jl"
+			"ZW5zaG90PC9leGlmOlVzZXJDb21tZW50PgogICAgICAgICA8ZXhpZjpQaXhlbFlEaW1lbnNpb24+"
+			"NTg4PC9leGlmOlBpeGVsWURpbWVuc2lvbj4KICAgICAgICAgPHRpZmY6UmVzb2x1dGlvblVuaXQ+"
+			"MjwvdGlmZjpSZXNvbHV0aW9uVW5pdD4KICAgICAgICAgPHRpZmY6WVJlc29sdXRpb24+MTQ0PC90"
+			"aWZmOllSZXNvbHV0aW9uPgogICAgICAgICA8dGlmZjpYUmVzb2x1dGlvbj4xNDQ8L3RpZmY6WFJl"
+			"c29sdXRpb24+CiAgICAgICAgIDx0aWZmOk9yaWVudGF0aW9uPjE8L3RpZmY6T3JpZW50YXRpb24+"
+			"CiAgICAgIDwvcmRmOkRlc2NyaXB0aW9uPgogICA8L3JkZjpSREY+CjwveDp4bXBtZXRhPgoiKakC"
+			"AABAAElEQVR4Ae2dB5wURfr3ZyNhYclZkAxLEgmiBEEliQJG9AQjGFAUxMx7Hip/ldMTEU7hToXz"
+			"QPRMnJETFRUREAERkSQCioAISF6WhaXf39NO93bPTuiZ7Zmt3vn159Mz1dVVTz/1re56umL7fNxI"
+			"gARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIwPsEUryfBKYgVgKaptWaNWvWr7/99psu"
+			"Qv5r1qwZqzg9Xp06dXxDhw5V/r7atGnTtP/+97+dofQe7OtPnjz5ZaVKld6/+eabcyMBWLdu3VPv"
+			"v//+WGu4U045xXfeeef5XnrppZPwP4Z9B/Yvrrzyygdx7hdrWNXcuAf6/Prrr2NSUlI+b9CgwdQh"
+			"Q4YcVU1H6kMCJKAIARiOlA8//HAx1NGMHQW/6Tb8ov3v0qWLyFB+Q2F5RVpaWmB6c5cvX14pnPLg"
+			"ljp69Oh8hLHFvfzyy7XVq1fb/CTMa6+9tj6cPBXO3XXXXW8b6SlXrtzBDRs2VFdBL+pAAiSgIIHD"
+			"hw/3btSokVnYtWzZUmvRooV5DJVjcp9xxhkFCia3iEowApXOP//8ImkcP3783CKBLR6I17Rhw4ZF"
+			"4r377ruhjIfyPFDjvCw7O9tME2pQu5HOMpZk00kCJEACsAqalom3TWmeMQuMN954QxMDYvWLxY2a"
+			"xxqvMP7Pf/6zLDCNp512GvBolUOl4ZtvvhkfGAdNfdrx48dDGY9doWSp4o/0lnv44Ydtef+vf/1r"
+			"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"
+			"Gg+HoBiMBEiABEigkACNRyELukiABEiABBwSoPFwCIrBSIAESIAECgnQeBSyoIsESIAESMAhARoP"
+			"h6AYjARIgARIoJAAjUchC7pIgARIgAQcEqDxcAiKwUiABEiABAoJ0HgUsqCLBEiABEjAIQEaD4eg"
+			"GIwESIAESKCQAI1HIQu6SIAESIAEHBKg8XAIisFIgARIgAQKCdB4FLKgiwRIgARIwCEBGg+HoBiM"
+			"BEiABEigkACNRyELukiABEiABBwSoPFwCIrBSIAESIAECgnQeBSyoIsESIAESMAhARoPh6AYjARI"
+			"gARIoJAAjUchC7pIgARIgAQcEqDxcAiKwUiABEiABAoJ0HgUsqCLBEiABEjAIQEaD4egGIwESIAE"
+			"SKCQAI1HIQu6SIAESIAEHBKg8XAIisFIgARIgAQKCdB4FLKgiwRIgARIwCEBGg+HoBiMBEiABEig"
+			"kACNRyELukiABEiABBwSoPFwCIrBSIAESIAECgnQeBSyoIsESIAESMAhARoPh6AYjARIgARIoJAA"
+			"jUchC7pIgARIgAQcEqDxcAiKwUiABEiABAoJ0HgUsqCLBEiABEjAIYF0h+EYrBgENE1L//vf/57z"
+			"3nvvVa5Vq1aFnJycCidPnsxKSUkph3Pl5R/iZS+L47KpqanyXwbHsmda/sUtu+RbpshFXN2N4zS/"
+			"vxzLS4Ecy7++I1wqwoufbLG8NJz8I6rPB1kF4oY8w0/+jb0A/icQ5gT8jmM/geN8HOfDLXse9lzs"
+			"R+B3EOdk34fjvUj3rwUFBdvh3ta/f/8dnTp1kvjcghAAs4q4n3K+/fbbIGfpZSWwZcsW3y+//OLr"
+			"16+f784771yH++6Q9TzdpZTAGWecoSFp+t6rVy/599w2a9asFlDaTAfdkVnUqVNHmz9//uXFzeyf"
+			"fvqpyv79+6sUV87vv/9eacGCBR13795dsbiyvvjiiyqrV68ulk6fffbZOWlpabynoniuMjIytNdf"
+			"f71rcfOvJOK3b9/ezOu+ffsqUQ6y5pGAO2Hjxo0VEnCZUnWJnTt3+h588MHX8IZdxl9riTp9l19+"
+			"edqpp566DYWG1JKyIceoKUUl6/vvv8+sWrXq74iUOmjQoGOQJbVGvfYVlSAEFp169OixDfKKpdOy"
+			"ZcuyUEuL9vJJHf748eNSA0lJagguJj6W5gsXL58covDWUDY5UupuKtesWeNbt27dqbFKRQHbAHGz"
+			"UGhkDR8+vHascpYuXdoIcfVn5Z133inz9ddf141V1ldffSXpyUJNplg6iYxYdUjmeHgWaTxcugFY"
+			"83AJZDgx5cuXtxmPd99914e3z3BRkvbcjBkzfGPHjtXTf+TIEV+5cuVa4eCHWICcOHGitRHv6NGj"
+			"UmjvMI6j+Ucto6E1fHZ2thilbVY/p27UWtoYYQ8dOhSzTug7szWfLV682NeqlaDiZiWAfiHfsGHD"
+			"TC/UQmk8TBrFc9B4FI+f09jS8W1uWVlZvsqVK/MmNokUOqZNm6YVHumd8m1x/LbVLwq3xNU39A/U"
+			"h2OJ/zCqPxT4dawR0LFfy3ocjRtx2xnhYZRi1gkysg058l+xYkVfpUqVykGmDEjg5ifw1ltv2e4n"
+			"8OFz59LdwWYrl0BGEGMzHhHC8rSdQEv7ofMjlBOm8YABiLmpCXJqWq+KvoYa1uNo3JBlNR4x64Rr"
+			"2oyHXwcZ4cYtDAHwp/EIwyeaUzQe0dCKMSwKLhleyy02As1ji6bXWsx2HORBzAU+rl81QIfA44DT"
+			"oQ+hhys6oQwMpkNMAwJCa1v6ztB4uJenNB7usQwpCU0VNB4h6UQ8UT1iiNABzFoLCo2YO8xR4Nt0"
+			"gKziDLM1jSHui5h1QpIDjcdJ6EXjEfpe4BmXCdB4uAw0mDg0c7DZKhgYZ34xFdQo8OXetnJv5Oxy"
+			"QUPZ+jggu3LQUBE8/TplGMFwXBydbE1pkCmTK7lFIIBnkc1WERg5PU3j4ZRUMcLhjdAsMIohJlmj"
+			"xlRQA1Zgba9FMQDKqChzK0bNI/A+KI5OMuLLum22HtAdnADyjsYjOJqofWk8okYWfQS8YQYWZNEL"
+			"YYxoCQTOg6iLfIip4EB50zTg4tUCjp0elg8IGLNOkNM4QNZPAcc8DEKAxiMIlBi9aDxiBBdNNNyw"
+			"gW+c0URPtrBurWdVB8YikF3UQ9MhQ9YEk3XHrFtgf4P1XDh3VatOfndMOuEitnsKsmg8wpH3n6Px"
+			"cADJYRAaD4egihmMNQ+HAPfs2SOLJJobFpCUZTxiqTG0O3DggCkHa1yJu5Lp4dyR+eOPP9pC5+Xl"
+			"xTpyq9Gvv/5qylqxYoW4Y9Jp3z4bJh/a8n82BdMRkgCNR0g0UZ+g8YgaWfQRWPNwzgxLktjeoL/7"
+			"7juJHMt9OgiFvHlhWVUVWyPTw7mjKhYhtIWeN29erM1WZ8j6Ssa2a9cuccaiUzUsrGiI0f+xuu4W"
+			"mwcPghJgh3lQLDF5xvJQxnShJI8UddNEsvLC2kOLrWnPzNQrbYHNRtYgRdyoqaTizfxyFBTmOVnq"
+			"BNsA08O5o3PZsrbVZXxYnsQ6isuxJCxHUrhOBmL5m61i0ik93X5Lde3alcbDQU6w5uEAksMgNB4O"
+			"QRUnGJpeYipsinNNr8bFqrO2pUjwHRRJSvco09MYy5zY7m00h/m+/PLLe1BgG980iShSmsvQ9PVk"
+			"4DczsORF1E1pkJU1ffr0HL/B0K8tBm3hwoVR63T48OG/yfpoxla7dm1fs2bNdhjH/A9LICXsWZ4s"
+			"PQRKw/c80MzxFHJEem/1Hd+FkH9uQQigcM3AopHysSiT19NPP50H/yZBghfxkviLFi1aidqCGd+Q"
+			"1aRJEw1NRW8ijCMDkp+ff/PFF19cRI7Imzhx4ljIcdRfSZmR5gAAHNFJREFUgXCpS5YseRsLZBaR"
+			"1bBhQw3LzzvWCbWpm4cMGWKTc//99y8qAoIeOgH/2lYmL+TD+V5Eo+L3PJTnWBqMxwcffDAFoM0b"
+			"mMYj/G2HZcs7Yfa1yUvcEyZM0NBf8BQK4pCTBnGuwdy5c9digUAzrpW7uFu3bq2hH2UzwrbFXuQt"
+			"VPyw1927d++cSy+9NKQcNH9o48ePF53eRvhW2IsYJL+sBljGfVmVKlVCysKXJTX0YUTUCR+1mnPF"
+			"FVfY5GB1XQ2d8OYaXuHJJt/ZQOOB5fVjaSYscXA0HjFkQSkxHtOQdPOhp/GIfCM88sgj11mZiVtq"
+			"DpMmTdJWrVq1DMutj0Dh3Ev2zZs334ivNa7q3r27ydiIe+6552r169e3+csX5a688krt/fffP4wv"
+			"A06DjJux34hmpCn4yt++u+++W8Oqx0Xi3HTTTTY/uUbjxo21v/3tb6JTAQzJu5BzH/ZRW7dunTR7"
+			"9uxdZ599dpE44oePVNn80YehiWEI1Ck3N3cKllvfd99992n4gJQtjnxJEF9bnAo9uIUgQOMRAkwy"
+			"eJcG44EC4QXklfng03g4u3NvueWWkVZuVrcYAHnrxvc+TK7W8+I+88wzNfRZaBjBpdWoUSNkOHSA"
+			"a9WqVdOstR2rLCmkX3755X1oMnrijjvu2Gs9Z3WLAahZs2ZYnfBddg01CG3t2rW6/tb4VrfUnkTn"
+			"UDqJ/8yZM+VLi7a+HcjgZiEQaDzQbDXQctozTtY8Ysiq0mA80OcxE0k3Cy8aD+c3wrPPPjs0WF+B"
+			"lWegW5qUbr31Vg01iRdQuHbH3gPzPGb26tXLzIPAOKGOpYaA/HofMvRhX/hPQ8f3ZHyTJSpZopPU"
+			"XA4ePGjTSWpGoa4dyv+UU07RPvroo1HQpUizG+JwsxCg8bDASDZnaTAe6POYjXwzCwkaj+ju4m3b"
+			"trVFs81BqSFYOQa6pYYwdOjQ/G+++eYBFKwVA68ifhil9ACat/ID4wYeN2rUSMNIr1VoNuoWrJBG"
+			"c1fHBx54YFe4/hWRKTqhiaxg+fLld4fSCV+7GwedZFxx2PTBkBVMnjz5Cchx1FEPeUm/BRoPDKYY"
+			"5EUoKtY87IPFvUjVGzqTczHyCX0W36HArPrQQw/12LRp09ANGzaci73uli1bDmGY6o8tWrRY2LJl"
+			"y0X4DOty1FJ+xVt+0KXJ4X8IajwOWU/s2LGjLmS1hZwm69evb4DP1GrNmzc/BFkbmzZtugFDXzch"
+			"/OFRo0YF1RxNSisgp/Zf/vKXU6FHDzRD9d24cWNb9L9kozltP+R8g30x9PocRm8LZBVOOrFI9Ov0"
+			"mOiE4cRN8M32s7C3g06nwnAdh07b0KG+HLJWon9ls8gZM2aMRQKd0RAAP9bWogEWJiwLtTBwXDxV"
+			"ZCSOi7KTQhSeeflK3qf+vVhplgIYArb595hlQY7UFLb691kxC0JEf/o2wCk7tzgRAGf2EbnEliBd"
+			"AhlBDI10BEA8TQIk4C0CNB6JyS8aj8Rw5lVIICwBNA+yFSAsIecnaTycs4o5JG5YGo+Y6TEiCZCA"
+			"igRoPBKQK2hn5dtOAjjzEiQQiQCeRXaYR4Lk8DyNh0NQxQmG+5U1j+IAZFwScIkAjYdLICGGxsM9"
+			"luEk0XiEo8NzJJA4Aqx5uMSaxsMlkOHEsM8jHB2eI4HEEWDNwz3WNB7usQwniZzD0eE5EkgQAXxb"
+			"h8+iS6wJ0iWQ4cSwzyMcHZ4jgcQRYM3DPdY0Hu6xDCkJzVbkHJIOT5BA4gjQeLjHmoWaeyzDSWKH"
+			"eTg6PEcCiSPADnOXWNN4uAQyghhyjgCIp0kgEQTYCuAeZRZq7rEMJ4k1j3B0eI4EEkeANQ+XWNN4"
+			"uAQyghhyjgCIp0kgEQTY5+EeZRZq7rEMJ4mcw9HhORJIEAEO1XUPNAs191iGlIS3HXIOSYcnSCBx"
+			"BFjzcI81CzX3WIaUxE66kGh4ggQSTYB9Hi4Rp/FwCWQEMRkRzvM0CZBAAgjwRc49yDQe7rEMJ4mc"
+			"w9HhORIgAc8RYKHmuSyjwiRAArESYJ9HrOSKxqPxKMokHj7kHA+qlEkC0RNgn0f0zILGYKEWFIvr"
+			"nuTsOlIKJIHoCbDPI3pmoWKwUAtFxl1/cnaXJ6WRQKwEWPOIlVxAPBZqAUDidEjOcQJLsSQQDQH2"
+			"eURDK3xYFmrh+bh1Ns0tQZRDAiQQOwE2W8XOLjAmjUcgER6TAAmUZgJstnIpd2k8XAIZQQw5RwDE"
+			"0ySQCAKsebhHmYWaeyzDSSLncHR4jgQSR4A1D5dYs1BzCSTFkAAJqE+AHebu5RGNh3ssw0ki53B0"
+			"eI4EEkQAxoPPokusCdIlkBRDAiTgCQJstnIpm2g8XAIZTgzfdsLR4TkSSBwBdpi7x5rGwz2WlEQC"
+			"JKA4AfZ5uJdBNB7usQwpCW87nCQYkg5PkEDiCPAztO6xpvFwjyUlkQAJkEDSEKDxSJqsZkJJgATY"
+			"bOXePUDj4R7LcJLIORwdniOBBBHg4BX3QLNQc48lJZEACahPgEN1XcojGg+XQFIMCZCA+gQ4VNe9"
+			"PKLxcI8lJZEACShOgH0e7mUQjYd7LCmJBEhAcQIcquteBtF4uMeSkkiABBQnkJaWxj4Pl/KIxsMl"
+			"kBRDAiSgPgH2ebiXRzQe7rGkJBIgAcUJ0Hi4l0E0Hu6xpCQSIAH1CbDZyqU8ovFwCSTFkAAJqE+A"
+			"NQ/38ojGwz2WlEQCJKA4gdTUVNY8XMojGg+XQFIMCZCA+gRY83Avj2g83GNJSSRAAooToPFwL4No"
+			"PNxjSUkkQAKKE2CzlXsZROPhHktKIgESUJ8AyzyX8oggXQJJMSRAAuoTYLOVe3lE4+EeS0oiARJQ"
+			"nwBHW7mURzQeLoGkGBIgAfUJ8GNQ7uURjYd7LCmJBEhAcQJstnIvg2g83GNJSSRAAuoTYLOVS3lE"
+			"4+ESSIohARJQnwCbrdzLIxoP91hSEgmQgOIE2GzlXgbReLjHkpJIgAQUJ0Dj4V4G0Xi4x5KSSIAE"
+			"FCfAGebuZRCNh3ssKYkESEBxAqx5uJdBNB7usaQkEiABxQmww9y9DKLxcI8lJZEACShOADWPNMVV"
+			"9Ix6NB6eySoqSgIkUFwCrHkUl2BhfBqPQhZ0kQAJlHIC7PNwL4NpPNxjSUkkQAKKE2DNw70MovFw"
+			"jyUlkQAJKE6ANQ/3MojGwz2WlEQCJKA4ARoP9zKIxsM9lpREAiSgOAE2W7mXQTQe7rGkJBIgAfUJ"
+			"cFVdl/KIxsMlkBRDAiTgCQLpntDSA0oqbTzQPsm3BA/cRFSRBLxCgM1W7uWU0sbDvWRSEgmQAAn4"
+			"fHghZc3DpRuBxsMlkBRDAiTgCQIs81zKJoJ0CSTFkAAJeIIAyzyXsokgXQJJMSRAAp4gwGYrl7KJ"
+			"xsMlkBRDAiTgCQIs81zKJoJ0CSTFkAAJqE8Ao61Y83Apm2g8XAJJMSRAAuoT4PIk7uURjYd7LCmJ"
+			"BEhAfQKsebiURzQeLoEMJYYTHUORoT8JJJ4Am63cY07j4R7LqCTRqESFi4FJIGoCIZ4x1jyiJhk8"
+			"Ao1HcC70JQESKJ0EaDxcylcaD5dAUgwJkID6BFAbyVBfS29oqLrx4MKI3riPqCUJeIIA+zzcyybV"
+			"jYd7KaUkEiCBpCeAmgebrVy6C2g8XAJJMSRAAuoTQM2DzVYuZRONh0sgKYYESMATBDI9oaUHlFTd"
+			"eLDPwwM3EVUkAa8QYIe5ezmluvFwL6UlJ4kGsOTY88okQAJxIkDjESewDsTSqDiAxCAkUAwCfMaK"
+			"AS9SVNWNBzM/Ug7yPAmQQFQEQsw8j0oGA/t8qhsP5hEJkAAJkICCBFQ3HqWh5hEqDaH8FbxNqBIJ"
+			"eJIAn7E4ZhuNRxzhUjQJkICSBGhUXMgWGg8XIEYQEepGDeUfQRxPkwAJOCTAZ8whqFiC0XjEQi26"
+			"OLyBo+PF0CQQbwJ8Jl0gTOPhAsQIIkLdqKH8I4jjaRIgAYcEQj1jofwdimUwIaC68VBdPyd3Uagb"
+			"NZS/E5kMQwIkEJlAqPKDz15kdhFDhIIbMWKCAqiunxMModIQyt+JTIYhARKITCCUkeCzF5ldxBCq"
+			"Q1Rdv4iAESBUGkL5O5HJMCRAApEJhHrGQvlHlsgQJgHVIaaZmnrXEYpxaUibd3OFmicDgVDPWCj/"
+			"ZGDiWhpDFWyuXaCYgkrD2vuhPj7DG7iYNwejk0AEAqGevVD+EcTxtJWA6sbDtvY+1qSx6u4VdygD"
+			"GMrfK+miniSgOoFQRoLPngs5p7rxKPPLL7+Yyfzpp59Mt4cctjSI3j/++KP8lZEfbiRAAnEjUGbb"
+			"tm024T///LMcl7V5euBgx44dppabN2823SXpUN14lD9w4IDJZ//+/abbQ44Kv/76q03dQ4cOyXF5"
+			"mycPSIAE3CaQZS10RfjBgwflr4L8eGnzlxm6yvv27VNCddWNR2UlKBVPiVBpqFI8sYxNAiQQgUCo"
+			"Z69qhHg87YCA6sajjoM0qB6kQQgFQ/mHCE5vEiCBKAmEesZOjVIOgwchoLrxaBNEZ695nRNC4V4h"
+			"/OlNAiTgDoFeIcT0CeFP7ygIKGM85Otee/fuHbNgwYK38/PzO+JYhrJeG5gWCYe99p49e4Z9/vnn"
+			"Tx4+fLhWYJiSPBb9NmzYcOVXX311EdxnQJcbQ+hzC853XrJkyRU//PDDEIkXIhy9SYAEHBCQZ+j7"
+			"778fsmLFCnme5Nm7JUS0a44fP36WPHtbtmy5QqVnD7qko39jCMrBsSgP++O4NvYi5bT4ybkjR46c"
+			"/+mnn45BP4iUN8k5/B8jkBpUqFBBxuJqdevW1V544QXtxIkTWlZWlu4n/pUrV9YAa9/48eO18uXL"
+			"6/6nnXbaohA3SIl4/+tf/2oiusrevXt3bfny5dojjzxipkH8J02apC1dulTr0qWL6T937lyJx40E"
+			"SCBGAs8//3wOourPVM+ePbVvvvlGu++++8xnTM7985//1BYtWqR16tRJ909JSdFUevbkxblJkya6"
+			"bhUrVtQmTpyo5eXlaeXKlTPTUa1aNQ3htKlTp2o1atTQ/atWrart3r27Y4zovB3ttddea2pkvPHf"
+			"rl07rWzZsiY0MRj169c3j/3h8lVK+TXXXCNvPKaOcnN26NDBPJZzxo1rDTdixIgzVUoHdSEBrxEY"
+			"MmRIb+hsPmtpaWla+/btzWM5d8YZZ9iOxe/2229X5tlbvXp1S2saxC3GJDMz09RbjEqLFi3MYyP8"
+			"hx9+2Aju5NvQ1FMdqS4CJJIfLPJ2lWg9+uij0k8TdTomT57cTqV0UBcS8BqBhx56qDt0jvrZe+65"
+			"55R59jCUuFosaZA469evr+i1PHNFX7TXZVprGU4BDh48+HVXFHBJCJqjpA8m6hsYzVulYWSZSxQp"
+			"hgSiJ4C2/yKtF5AS8Vlcu3atMs8eysF0ae52orc1zCmnnIKoSdxviiafXVYgTtzTpk0bhXDKbMjA"
+			"MlWqVIkq82vVqiUZzxnnyuQiFfEiATxD2Ua/KfR39Aw2aNBAuWcP/RybnOpvhBs9evT/Ep1nRXrx"
+			"E62A9Xp9+/Z9yXrsxI04XzkJl6gw6OM41qtXr6imwp933nmHJF6idOR1SKCUEjh89tlnR5U0FZ+9"
+			"c889919RJQKB+/Tpo1QLTLT6Fzs8lhI4OzU11dEbAy6mnXrqqfLWoNxM7WexiX5O9xdffFHCcyMB"
+			"EigmAYxk/BgiHD97s2fPVu7ZkxFXMnrKaTrKlCmjoa9EOtqTdxNDEDgyCTRCQhw+fHgB4ihVe5Lc"
+			"Q8dV/3B6B57DYm39JB43EiCB4hH49ttvh0NCyDLDek5GQu7atUu5Zw9lWoVLL73UURokPaipIIpW"
+			"tnjkPB4bAFLuv//+XGsGh3O//PLLr6mYZKSjtrSlhtPdONe8eXPJeKUmOqrIlDqRgBMCeJaaSR8i"
+			"wkbc27Ztq+yzhxFgjvt///rXv251wsbtMEq9tcubQP/+/ac7SSTC+tBeOdtJ2BII8xt0c3TZ3r1l"
+			"aLpvt6PADEQCJBCJwM+l4dlDGp6JlFDjPMrMvxvupP5He18XJyMmMLNc3hpqqwoLtaJ3oVvEt583"
+			"33xTydqTqlypFwlEIjBjxow1CBPx2fvggw+UffZQtrWVPt1I6fCP1GwdiUlSnAe0rAsvvDAitLFj"
+			"xyrZ32FkEtpSL5aaVLjMlxmwv//++wAjDv9JgASKTwDrVd0MKWGfPZmxjaWOlH32UA6WveGGG8Km"
+			"QdI4bNgwBOUwf/OuwZotmyNlPt4aVG2y0tOBDK0jbarh0iFLJWCTmfXcSIAEXCKAZ6qJ9CVCXMi9"
+			"R48eyj97c+bMWR0uDXJu1qxZK13CVjrEYKmS28JBk7cGrKar3CgJK33cmal33nlnQbh0PPDAA3kI"
+			"x9V0reDoJoFiEsAzlT5y5MiQhgPiZbFS5Z89fIF0RLjWCzmHFo6ri4mrdEVH5jdq2LBhyMzHRCAE"
+			"0WQNGKU3f+0oZDo++eSTKUongMqRgEcJoC9xPlQP+ex9+eWXyj97KOMayuKwodIhiz5iq+fRLIqP"
+			"2gCSdtNNN4WENmHCBOXfGoQMake9MzIygqZDlljOzc1VZjXP+OQkpZJAyRDA9y0GS58irl5kz87O"
+			"liXNlX/2UA6mo2+3iP5Gmu699958hFFqxGzJ5HbAVd94441ZBqTAf3zEZWpAcCUPkbGVpW01UH85"
+			"xnICOK2VV1JxKkUCHieAZ6t6586dgz57AwcO9MyzN2/evP8hK4KmAy0XnigHE34rYRRSt/T09CLQ"
+			"5K0BXwHrkXCFYrgg7tCUhx9+WOZwFEkHJvasj0Eko5AACTggIM8e+hQPImiRZ++ZZ55Z60CEEkHw"
+			"VcFLrN/yMNIjH8nDaLGOSiipmhLI/HJdu3YtkvGDBg2St4ZKqukbSh98texunCuSjpUrV7KjKxQ0"
+			"+pOACwQ+/vjjcRBT5NnDp2qHuSA+ISJQ1tWWPt7AdAwYMEDKwcyEKOHFi+DjLgsCoeGt4SCgeWaE"
+			"EnRtaHwy10iL1J6w1fBinlBnEvAKgaNHjzYKfGuvXr26p549KJuK1osiozanTJnytlfyoUT0XLx4"
+			"cU9c2GZ116xZM7FElInxopL5GBVhqz7jYy+b4O8ZAxhj0hmNBEqUgDx7+Fyr7dnr16+f5549lIMv"
+			"AqStHMR0BvncNbdQBJD5GThns7rwU36URGB6MAv0eviZmX/rrbf2DQzDYxIgAfcJXHTRRdI8bD57"
+			"99xzj+eePYwM62BNA9wy2jTNfVqlTGLjxo1vMcC1atUKzDTPfaf3H//4hxjBnf50rEYaOLyulN2n"
+			"TI6aBPBp2nRo9jN2MSCefPakvMAq3dv9adAw9+NauLlFIiDgzj///BcxvC4X3/l+F8eebO5BG2WZ"
+			"s846qy36ceRm5kYCJJAgArfffrv+7Plf4hJ0VXcvg++U1MTquWsGDx78T5QhfPl0Fy+lkQAJkAAJ"
+			"kAAJkAAJkAAJkAAJkAAJkAAJkAAJkAAJkAAJkAAJkAAJkAAJkAAJKEnAqyPFlIRJpUiABEqUgKeG"
+			"vc6dO/f21157bRwm2bXCarX7SpScw4tj5csmy5YtG7tx48ZrsTRCVsuWLbcMGTJkHL7T/ho+5nLS"
+			"oRgGIwESiJEAFhesiXWursNM7Wv279/fuGnTpssx/H8SvvT5jsrP4LZt2+rhg1B/RrJ7QM96ePnM"
+			"gjsN/3twvAu7zFtZgiVYPsfcj7UqpyXGrHMnGiDVw7Ie+kzR2bNny8RBpTfoW+aSSy6ZByXN2a2G"
+			"u3bt2trbb7+9AGE8ZbyVBk7lSCCAgDxfmBt2l6xnhVO2PTU1VRs9evRKhFF2pjZeMo3JjTbdA9Mi"
+			"x1iFXNnvsQdkS+IOkbnZBw8evO+uu+4yAcJ4yLc+lN2gc/r1118vS67rOvfu3Vu77777tC5duphp"
+			"kMUS165d20fZRFAxEvA4gRUrVlxcsWJF/Zk75ZRTtDFjxmh33HGHhtna5nP44osvDlc1mTAe5qxy"
+			"6GjqHMwN49FA1XSUiF74INTpHTt21GTteiswfPR9aYko5PCiWPL5OlQhdZ3vv/9+2BLtHOyp2Mvj"
+			"3HxZVVfSM3z4cKmZcCMBEnCZAJ61NHy+IQ9itWbNmmk7duxYCr/G2Mvie0Dnip+c69atm7zdK7mh"
+			"ia3JgQMH/oevIh6EW7Pu27dv15o0aaKnYdSoUauQLrZiWHNx4sSJG3GsA7L+o+YhFlnZDfrpestb"
+			"Dz7YMt6qKDK54c0336ynqUOHDpus5+gmARJwh8Avv/zS3PgMLV428djZv30xc+bM63Jycjbha4MD"
+			"3bli4qQgLT0uvfRSvQyRb30cO3YsJ3FX98iV0FzVcuvWrWuwa7IbbZe4GWSZZWU3rD0jRkHr1KmT"
+			"3LS2D1fh+ME//elPesZjoUelm9+UBUzFSCACgSeffHIUgmjSPJyXJ4vQam2we35NKEnDI488ojdn"
+			"SVPcb7/9Jsu1cwtFAMBSsA+tVauWXujizT4/VFgV/Hft2tUOzVOLUbU83aoP0tD68OHDWtWqVfV0"
+			"XHzxxT2t5+kmARJwhwCacl6DJFmBVvv88881+QJpnTp1pAl8L/oeF8K43Ijnsbw7V0uclHXr1vXK"
+			"yMjQyw8064tVLJu4q3v0SgLJYjwEnqc26H8Kht7l48NQesZD+V0YdqzsSA9PwaWyJBBAAC9m5kgl"
+			"o7BFEOPZ0//R35Enw3gDoip7iDIkFYNv9E87SHMVtsHKKquSYgCV4lXjAd2bTp8+Pb9GjRrmzXvv"
+			"vfe2UIkvdSGB0kQAtYtcpEd/3mSAytSpUzV8fS/vm2++0YYOHWo+hxMmTFjklXRjntt5kiYZZox0"
+			"7EW5wpdPp5lnMR5KN1tZ04Nx5t1PP/1082atXLmy9sILL8hNwI0ESCBOBDBK8zBE68/d66+//jEK"
+			"Wplg55MCF/ufzznnHP2cDNvFViZOargmFjqmwiDukiTgU7qiM+d1REPXYjzkxlB+mzRp0mBjxEfZ"
+			"smVlrsde9Ic0Vl5xKkgCHieAz88uRxI0rOQgBW1da3JwnDZjxgzzhQ7DYataz6voRh9qD0mP7HPm"
+			"zJE0Zaiop7I6wXjo3zNXfaiuAHz00Uf74E/PbHwBTNu8efMUZriytxYVK2UEMBlwsjx/9erJqh5a"
+			"F2vycJyC2ohpPDCst5r1vGpu0ffOO+/UJx1XqlRJy83NfUI1HZXXB8ZD1rPSYDyWqaysrEmTnp6u"
+			"35wjRozYh8w/TWV9qRsJlDYCL7300vlIkyaTdTFBcCeewXJGGuGuc8899+jPpzQjY8s0zqn4D/3q"
+			"G7Pir776atG3nYp6Kq0TjIdeFYXxmKWyorgxF0M/fYw5+jw0LIpo3QvQcbcT+6wtW7Y0VDkd1I0E"
+			"vEoABWxlmQcB/fVhunhbFwPSBXu9r776anG5cuX0c/7155ROJozfaEmH7NLxj81zQ4xLHDAWFHxS"
+			"AMJ4KL0wYt++ffUZ5kaGh/rH24QMu+NGAiQQBwJYt+oFY5kgeXOHodAGDBigGa0CMgoLzcm14nBp"
+			"V0W+8847cyFQNx5Llix531XhySIMbxL1kNbt7733XhWV09y6dWupBl+EfSb2tdiNkR+y1o4YDBke"
+			"OOHUU0+tg39uJEACcSCAN/S0//73v68aa8nhEnoBLP+y+gMWTuwYh8u6LhIzys+C0F0weu9iiXZ9"
+			"1JjrF4lBIBfTigEao5AACXiDAAxISn5+fsvvvvvuTsyNGIwZ5gfatGnzAr7l8Q/USg54IxXUkgRI"
+			"gARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARI"
+			"gARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARIgARI"
+			"gARIwEbg/wMFGr93OduO3gAAAABJRU5ErkJggg=="
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 121.92 170.434 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "020e47aa-8379-4b29-8aa8-8776025f5b61")
+		(property "Reference" "J8"
+			(at 128.524 163.068 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Fan Out"
+			(at 131.318 165.354 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 121.92 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 121.92 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 121.92 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "eb6dda7e-ce16-44c4-a45f-0b01bf771d5c")
+		)
+		(pin "1"
+			(uuid "63f80265-8027-4c61-96f6-c9634ecaefeb")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "J8")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 130.81 170.434 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "170fc035-ddd7-4201-a7f1-0ad55858cdfe")
+		(property "Reference" "J7"
+			(at 137.414 163.068 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Fan Out"
+			(at 140.208 165.354 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 130.81 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 130.81 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "301ab6fb-bead-45b5-ae15-b2dcc0347beb")
+		)
+		(pin "1"
+			(uuid "1bb55be5-7095-4d34-8140-1302cce640ed")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "J7")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x08_Socket")
+		(at 73.66 74.93 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1fec832b-b564-4ef3-97cc-e41a2dfc9f9b")
+		(property "Reference" "J"
+			(at 72.644 62.738 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Signal"
+			(at 69.85 63.754 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 73.66 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 73.66 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "1180a9ae-d1fd-4411-9020-056f57e09d1f")
+		)
+		(pin "3"
+			(uuid "3aa9e5af-b9a5-4535-8f83-b7063b6fd678")
+		)
+		(pin "4"
+			(uuid "b3af4440-8926-4d1b-a60e-934225137717")
+		)
+		(pin "1"
+			(uuid "f5c3eb58-8407-409b-852b-1784ea40f78b")
+		)
+		(pin "6"
+			(uuid "e4335632-7ad5-4c7e-b50f-3eaca0b6fe71")
+		)
+		(pin "2"
+			(uuid "499cb8cd-0fec-4db5-bfd7-eaed54fba834")
+		)
+		(pin "7"
+			(uuid "859fc487-c3f5-412b-937a-1c697bee9504")
+		)
+		(pin "8"
+			(uuid "a5bec4a2-f4f7-4226-b2de-4e7755e87881")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 229.87 57.15 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "24e206a1-68d5-48c7-8be2-0fb47f756438")
+		(property "Reference" "J4"
+			(at 227.838 63.754 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Vault Temp"
+			(at 223.52 61.722 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 229.87 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 229.87 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a86bf836-af28-4f4e-88b3-a175a1854c44")
+		)
+		(pin "1"
+			(uuid "531ffb3e-3756-43bd-bbf2-e03789df1709")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "J4")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 252.73 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c8b2422-8e5f-46ed-bd8a-bd4c561e3728")
+		(property "Reference" "#PWR07"
+			(at 252.73 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 252.73 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 252.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 252.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 252.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e7715e25-82a6-4c4f-bc02-f18c824f0c45")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "#PWR07")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 144.78 143.51 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2f913708-e921-4605-9e86-328f0885bb39")
+		(property "Reference" "J3"
+			(at 141.224 140.208 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Fan Out"
+			(at 139.446 142.494 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 144.78 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 144.78 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "a972db09-0bc1-4694-a9c7-4805933c3f7c")
+		)
+		(pin "1"
+			(uuid "b2847e7f-44e5-4334-b60e-3c50ea0918df")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "J3")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 219.71 111.76 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "33d09915-bfbe-4a2a-8c6c-6e9faacb117a")
+		(property "Reference" "R"
+			(at 215.392 110.744 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1780"
+			(at 213.106 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.932 111.76 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 219.71 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 219.71 111.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "98f87f2f-056f-4e3f-8d81-47b2d0d3b2a0")
+		)
+		(pin "1"
+			(uuid "f0d2e276-9b0e-4474-a66b-8e244984ab96")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "R4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 74.93 92.71 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3c6967c6-2aa3-4c29-b5db-46c95390f8d4")
+		(property "Reference" "J15"
+			(at 71.12 94.2733 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "12 VDC"
+			(at 72.136 90.932 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 74.93 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 74.93 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 74.93 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "768a2071-047d-43d5-9d0d-8434f5ce86a3")
+		)
+		(pin "2"
+			(uuid "d5a27858-1eb0-472f-9917-6680e5fdbbdb")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "J15")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 144.78 144.78 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3fe03dc2-913d-4380-bc88-62f920b5787d")
+		(property "Reference" "J"
+			(at 143.51 144.1449 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 143.51 146.6849 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 144.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 144.78 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9de40d23-28f9-41a5-b05a-abeb52d842ec")
+		)
+		(pin "2"
+			(uuid "fe14c3f1-3584-4a74-8408-283ec0373a11")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 232.41 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "47900443-7e68-489d-903a-b05c0b4e0ee5")
+		(property "Reference" "#PWR04"
+			(at 232.41 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 232.41 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 232.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 232.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 232.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fd3b0326-a5b1-4162-bf4b-fa68c09aa115")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "#PWR04")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_Coaxial")
+		(at 185.42 140.97 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "49eb0b95-4526-4e0e-8f3e-427a64ab20f0")
+		(property "Reference" "J"
+			(at 186.3969 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "Computer DC"
+			(at 183.8569 144.78 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 185.42 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)"
+			(at 185.42 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c159848b-ed6d-47be-bfe3-7005f767884d")
+		)
+		(pin "2"
+			(uuid "3ae89471-6402-46d3-8a36-2b670be2475b")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 229.87 55.88 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "57366233-387b-40de-8627-a7d40c728598")
+		(property "Reference" "J"
+			(at 233.68 53.9749 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 233.68 56.5149 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 229.87 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 229.87 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7468bd0b-524e-48e3-9f6e-aabfbbd505b7")
+		)
+		(pin "1"
+			(uuid "87c00caa-58c1-42b7-b590-2fc4516f2ce3")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 229.87 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "59784414-b64c-4037-adb1-d8dd31f5a49d")
+		(property "Reference" "C"
+			(at 225.552 78.486 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1"
+			(at 225.298 82.042 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 229.87 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 229.87 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ca1ab8c2-0b2a-4c48-bf52-9d3addd7eab6")
+		)
+		(pin "1"
+			(uuid "918eda91-da5f-48c3-b67e-5940f7871fef")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 144.78 124.46 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "67f66869-059a-409d-a405-4dd00f0f53c0")
+		(property "Reference" "FAN"
+			(at 149.352 124.714 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SPDT"
+			(at 145.542 128.778 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 152.4 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 144.78 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "9b65b838-a920-4cba-9c07-6f4af79a9225")
+		)
+		(pin "1"
+			(uuid "8e73c96b-adc4-4e93-bd5f-eb0bb1084732")
+		)
+		(pin "3"
+			(uuid "7931bfdc-9e45-4c99-b697-1705ffc17abf")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "FAN1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 219.71 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6ca4046d-ebd3-4eb8-b587-2cf2c0e9b799")
+		(property "Reference" "R"
+			(at 214.884 105.156 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "8200"
+			(at 212.852 102.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 217.932 104.14 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 219.71 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 219.71 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "40447a78-f58e-4246-9509-c00955c71682")
+		)
+		(pin "1"
+			(uuid "194daae1-b618-4ccd-98ec-f43bc555b6d8")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 152.4 133.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7607bab1-328c-4d4c-9d42-4d6d7b0a3855")
+		(property "Reference" "#PWR05"
+			(at 152.4 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 137.414 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 152.4 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 152.4 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "19d2e672-54a0-472b-a665-98309522e202")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "#PWR05")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 251.46 31.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7640b172-81b9-44d8-b38b-772d48e9c86d")
+		(property "Reference" "D3"
+			(at 251.46 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "LM335"
+			(at 251.46 28.702 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 251.46 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 251.46 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5fdbbca9-dc96-4f8c-8173-ca1c7cd09d90")
+		)
+		(pin "2"
+			(uuid "26edf300-29c8-45b1-a020-c4ef2797c0aa")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "D3")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 175.26 133.35 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7ad72a1c-b0a1-4f60-bd2d-df10f9ecddb2")
+		(property "Reference" "#PWR06"
+			(at 175.26 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 175.26 137.414 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 175.26 133.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "33d2698c-a615-4cde-a865-041199e92701")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "#PWR06")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VEE")
+		(at 88.9 91.44 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7e7b3492-882d-4164-b5db-6c38b6b0ad23")
+		(property "Reference" "#PWR"
+			(at 88.9 95.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VDD"
+			(at 86.614 88.646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VEE\""
+			(at 88.9 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d2d77322-927e-4446-a1dd-440f71c27a61")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D_Zener")
+		(at 231.14 31.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "90fa545f-0019-44f8-8ddb-88feaa8fbdc9")
+		(property "Reference" "D"
+			(at 231.14 25.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "LM335"
+			(at 231.14 28.702 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 231.14 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 231.14 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1162e4d7-6244-420f-89ea-21ad6c3dfee9")
+		)
+		(pin "2"
+			(uuid "3ececeb2-0b26-442f-9056-eb6b39633907")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 88.9 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9210db7e-d194-4c12-930a-df7367dbf985")
+		(property "Reference" "#PWR"
+			(at 88.9 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 88.9 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 88.9 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fbc52a4a-7f82-4f05-a1e4-a5357e76c47a")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4004")
+		(at 123.19 107.95 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9584c268-eb44-413a-ba88-6a4ccbb76404")
+		(property "Reference" "D"
+			(at 118.11 105.918 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1N4004"
+			(at 113.792 108.458 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+			(at 118.745 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/88503/1n4001.pdf"
+			(at 123.19 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "400V 1A General Purpose Rectifier Diode, DO-41"
+			(at 123.19 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 123.19 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 123.19 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7bdcc25b-30c1-4dbd-a140-6d7f445d2e02")
+		)
+		(pin "1"
+			(uuid "5fdbc9f0-7a31-4e20-a06b-fbf07cd3c2b4")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 251.46 35.56 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "978d1af1-ed64-4678-b552-65acaca61787")
+		(property "Reference" "C4"
+			(at 251.587 29.21 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "0.1"
+			(at 251.46 38.608 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 251.46 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 251.46 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4944a987-fa68-49be-9afe-828d48c777af")
+		)
+		(pin "2"
+			(uuid "2df61c15-9203-4ab4-9b60-4e25b55b779f")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "C4")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 250.19 55.88 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a0a15366-41da-4e30-9c11-c9981bec3d46")
+		(property "Reference" "J11"
+			(at 254 53.9749 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Value" "Conn_01x02_Pin"
+			(at 254 56.5149 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 250.19 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 250.19 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "f524fdc9-fda7-42ea-bdef-68c4bf21f749")
+		)
+		(pin "1"
+			(uuid "c4365e3d-b8d1-44b2-8a00-0298c01fd0e2")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "J11")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:DIPxx-1Cxx-51x")
+		(at 137.16 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bdbab097-e6f2-4ab7-a112-6833e1eb53ac")
+		(property "Reference" "K"
+			(at 146.558 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "DIP"
+			(at 135.636 111.506 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_StandexMeder_DIP_LowProfile"
+			(at 148.59 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://standexelectronics.com/wp-content/uploads/datasheet_reed_relay_DIP.pdf"
+			(at 137.16 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Standex Meder DIP reed relay, SPDT"
+			(at 137.16 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "6"
+			(uuid "57fec927-d563-4ce6-92cb-2a42f6ba82a3")
+		)
+		(pin "8"
+			(uuid "caec7a20-9e2c-4bb2-82aa-40fd291f81a4")
+		)
+		(pin "14"
+			(uuid "85b46d9a-5cd1-4199-8324-3b0fab194598")
+		)
+		(pin "2"
+			(uuid "c39d20f7-6a38-4d72-bfd2-9a965ec4b690")
+		)
+		(pin "1"
+			(uuid "af50f9cd-6d65-44a1-a8ff-7f34153397df")
+		)
+		(pin "7"
+			(uuid "a5faf541-c320-4701-b79a-d0f3ea3be642")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "K2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 250.19 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c8d48863-8309-4c86-9b91-6d3f21a11d8b")
+		(property "Reference" "C"
+			(at 245.618 78.486 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1"
+			(at 245.618 82.296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 250.19 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 250.19 80.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "482f27ea-0672-4ae4-a69a-37f75d244a2a")
+		)
+		(pin "1"
+			(uuid "361afebc-84af-4d8c-b5d8-b7014cad5bb3")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N4004")
+		(at 168.91 107.95 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c96ccdf4-27c0-42cc-8b13-8c1968949be5")
+		(property "Reference" "D4"
+			(at 163.83 105.918 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1N4004"
+			(at 159.512 108.458 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+			(at 164.465 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/88503/1n4001.pdf"
+			(at 168.91 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "400V 1A General Purpose Rectifier Diode, DO-41"
+			(at 168.91 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 168.91 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 168.91 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7d85c348-1727-4e3c-86fc-d77662475e41")
+		)
+		(pin "1"
+			(uuid "d942c3c5-9db4-4f06-9f57-6ee8b3e4341b")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "D4")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 250.19 57.15 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cde7c838-5600-436a-9ef3-06772eef9136")
+		(property "Reference" "J5"
+			(at 248.412 64.262 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "OutsideTemp"
+			(at 243.332 61.722 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 250.19 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 250.19 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 250.19 57.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b963ce7a-fcc6-43d2-bf05-563fabe9398b")
+		)
+		(pin "1"
+			(uuid "31e3cb99-3a6e-4c22-befb-e9386f971ce6")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "J5")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 219.71 119.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d631100a-94e6-4ec3-b04f-289cf713f404")
+		(property "Reference" "#PWR09"
+			(at 219.71 125.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 219.71 124.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 219.71 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 219.71 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "992cf99a-3628-4560-9caa-f470b4cb5c99")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "#PWR09")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 97.79 101.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d896adef-aafd-4156-b2d9-bacd766cce7e")
+		(property "Reference" "#PWR"
+			(at 97.79 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 97.79 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 97.79 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 97.79 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 97.79 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "53733018-cd50-4e66-bf32-359f46cc1f67")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Socket")
+		(at 114.3 170.434 90)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "df4d9e97-ab0e-442d-b483-d8c7c9471e4d")
+		(property "Reference" "J9"
+			(at 120.904 163.068 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "Fan Out"
+			(at 123.698 165.354 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 114.3 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 114.3 170.434 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "2dc3f337-dac2-4eac-80bb-0d60f91aec9c")
+		)
+		(pin "1"
+			(uuid "c9125bc9-a83e-4a18-9fd1-81b05feb9c5c")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/736f7c46-9bd9-49e2-b131-9f1d8e7c5acd"
+					(reference "J9")
+					(unit 1)
+				)
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small_US")
+		(at 231.14 35.56 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e1177c22-f156-4cfc-b01d-11a8ddc0fd97")
+		(property "Reference" "C"
+			(at 231.267 29.21 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "0.1"
+			(at 231.14 38.608 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "capacitor, small US symbol"
+			(at 231.14 35.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c2739e11-7d88-414f-af61-36a9fe946f8d")
+		)
+		(pin "2"
+			(uuid "33d42cca-61f3-44d0-a582-3335b3e21a09")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Relay:SANYOU_SRD_Form_C")
+		(at 182.88 107.95 0)
+		(mirror x)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e37c8261-ef45-4a50-846c-6ccdeba9effd")
+		(property "Reference" "K"
+			(at 194.31 109.2201 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Value" "12V Power Relay"
+			(at 186.69 117.856 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Relay_THT:Relay_SPDT_SANYOU_SRD_Series_Form_C"
+			(at 194.31 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.sanyourelay.ca/public/products/pdf/SRD.pdf"
+			(at 182.88 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Sanyo SRD relay, Single Pole Miniature Power Relay,"
+			(at 182.88 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "5"
+			(uuid "94f192ae-9147-452a-bfe1-ee662e2f164b")
+		)
+		(pin "2"
+			(uuid "55fedf92-93e9-4ee0-98bf-da00ab800de3")
+		)
+		(pin "4"
+			(uuid "bc13c9ee-ba44-449f-bc1a-49dcbc3b9963")
+		)
+		(pin "1"
+			(uuid "231b6bb9-9f24-4b68-8c3d-16eea3ed7cd4")
+		)
+		(pin "3"
+			(uuid "7de03476-12a4-4d79-8ae4-62159412a461")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "K4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x08_Pin")
+		(at 72.39 74.93 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f3a9f693-3a26-43fa-a480-15c618586b2a")
+		(property "Reference" "J"
+			(at 62.484 88.392 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Value" "To Arcom DB25"
+			(at 51.816 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 72.39 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x08, script generated"
+			(at 72.39 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "3231590b-2e98-4415-ab88-b3d7ebc85003")
+		)
+		(pin "2"
+			(uuid "b2f3d4cc-4e30-4091-ba7b-87a140eff87f")
+		)
+		(pin "4"
+			(uuid "ec2d41fb-8650-4166-9cd8-a5be0c7e1e83")
+		)
+		(pin "5"
+			(uuid "3e4f038b-cd71-4542-83bc-2493e3f0876f")
+		)
+		(pin "6"
+			(uuid "d810e36f-a616-4b4a-8c1e-9bd5c4c13ccd")
+		)
+		(pin "7"
+			(uuid "38cb291d-13f5-4594-bcba-e02c698a9d3f")
+		)
+		(pin "8"
+			(uuid "0d5ce2d4-37f6-457f-8480-03ff13d31d45")
+		)
+		(pin "1"
+			(uuid "d6009239-bc3d-4374-ac42-74795064603b")
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54/864fcf6c-1f9f-4507-acec-6ae09afa2a56"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

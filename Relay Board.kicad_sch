@@ -1,0 +1,125 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "6b997413-5885-45bb-8d2d-18ef07773b54")
+	(paper "A4")
+	(title_block
+		(company "Author: David Kensiski")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 171.45 60.96)
+		(end 194.31 69.85)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 28376a75-e0cb-4eda-94b6-7520e821e6dc)
+	)
+	(rectangle
+		(start 193.04 36.83)
+		(end 233.68 49.53)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 79096a07-b3b7-4c6c-a99e-149c9151f1c1)
+	)
+	(sheet
+		(at 124.46 92.71)
+		(size 41.91 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "736f7c46-9bd9-49e2-b131-9f1d8e7c5acd")
+		(property "Sheetname" "Arcom IO Breakout"
+			(at 124.46 91.9984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "io_breakout.kicad_sch"
+			(at 124.46 103.4546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 106.68 113.03)
+		(size 41.91 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "864fcf6c-1f9f-4507-acec-6ae09afa2a56")
+		(property "Sheetname" "Relay IO Board"
+			(at 106.68 112.3184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "io_breakout.kicad_sch"
+			(at 106.68 123.7746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Kenwood_Repeater"
+				(path "/6b997413-5885-45bb-8d2d-18ef07773b54"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
